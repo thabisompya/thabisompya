@@ -8,7 +8,7 @@ I like finding out why things break, and documenting the fix so the next person 
 
 | Project | What it shows |
 | --- | --- |
-| [Small office network](https://github.com/thabisompya/small-office-network-) | A Cisco Packet Tracer branch network: VLANs, VLSM addressing, inter-VLAN routing, DHCP, NAT, ACLs and SSH hardening, with a build guide and 17 verification tests |
+| [Small office network](https://github.com/thabisompya/small-office-network) | A Cisco Packet Tracer branch network: VLANs, VLSM addressing, inter-VLAN routing, DHCP, NAT, ACLs and SSH hardening, with a build guide and 17 verification tests |
 | [Subnet & VLSM calculator](https://github.com/thabisompya/subnet-calculator) · [live demo](https://thabisompya.github.io/subnet-calculator/) | A browser tool for subnet ranges and VLSM plans, with unit tests running on GitHub Actions |
 | [IT support runbooks](https://github.com/thabisompya/it-support-runbook) | Service desk procedures for connectivity, lockouts, new starters and printers, plus a PowerShell network health check |
 
