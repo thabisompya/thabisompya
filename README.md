@@ -1,6 +1,6 @@
 # Hi, I'm Thabiso Mpya
 
-**IT graduate in Network Management** from IIE Rosebank College, with 11 distinctions. I'm looking for a graduate programme, internship or entry-level role in **IT support, infrastructure or systems administration** in South Africa.
+**IT graduate in Network Management** from IIE Rosebank College, with 14 distinctions. I'm looking for a graduate programme, internship or entry-level role in **IT support, infrastructure or systems administration** in South Africa.
 
 I like finding out why things break, and documenting the fix so the next person doesn't have to.
 
@@ -22,7 +22,7 @@ I like finding out why things break, and documenting the fix so the next person 
 ## Education
 
 **Diploma in Information Technology – Network Management**, IIE Rosebank College (2022–2024)
-Distinctions include Network Design (89%), IT Project Management (86%), Network Server Administration (84%), Database Server Administration (82%), Network Architecture (81%), Introduction to Cloud Networking (79%) and Principles of Security (75%).
+Distinctions include Work Integrated Learning (90%), Network Design (89%), IT Project Management (86%), Network Server Administration (84%), Web Server Management (83%), Database Server Administration (82%), Network Architecture (81%) and Introduction to Cloud Networking (79%).
 
 ## Contact
 
